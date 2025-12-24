@@ -1,0 +1,9 @@
+const firebaseConfig = {
+  apiKey: "AIzaSyBxnLRNz8Zku6x4R6jaF9WIbsOZE9M8Zyo",
+  authDomain: "yusufstudio18shopier.firebaseapp.com",
+  databaseURL: "https://yusufstudio18shopier-default-rtdb.firebaseio.com",
+  projectId: "yusufstudio18shopier",
+  storageBucket: "yusufstudio18shopier.firebasestorage.app",
+  messagingSenderId: "816968364738",
+  appId: "1:816968364738:web:b454937478725d68aa815b"
+};
